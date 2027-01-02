@@ -30,14 +30,14 @@ to build any web application. It is focused on making you, the developer, as pro
 
 ***
 
-*You might also like [awesome-javascript](https://github.com/sorrycc/awesome-javascript) ⭐ 35,036 | 🐛 52 | 📅 2026-11-26.*
+*You might also like [awesome-javascript](https://github.com/sorrycc/awesome-javascript) ⭐ 35,028 | 🐛 33 | 📅 2026-12-19.*
 *Please read the [contribution guidelines](contributing.md) before contributing.*
 
 ***
 
 ## Contents
 
-* Awesome Ember.js [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 546,746 | 🐛 102 | 📅 2026-09-02
+* Awesome Ember.js [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 562,977 | 🐛 101 | 📅 2026-09-02
   * [Contents](#contents)
   * [Packages](#packages)
     * [AST](#ast)
@@ -174,8 +174,8 @@ to build any web application. It is focused on making you, the developer, as pro
 
 ### AST
 
-* [jscodeshift](https://github.com/facebook/jscodeshift) ⭐ 10,050 | 🐛 167 | 🌐 JavaScript | 📅 2026-11-14 - A JavaScript codemod toolkit.
-* [ember-template-recast](https://github.com/ember-template-lint/ember-template-recast) ⭐ 42 | 🐛 28 | 🌐 TypeScript | 📅 2025-05-21 - Non-destructive template transformer.
+* [jscodeshift](https://github.com/facebook/jscodeshift) ⭐ 10,062 | 🐛 175 | 🌐 JavaScript | 📅 2026-12-28 - A JavaScript codemod toolkit.
+* [ember-template-recast](https://github.com/ember-template-lint/ember-template-recast) ⭐ 43 | 🐛 28 | 🌐 TypeScript | 📅 2025-05-21 - Non-destructive template transformer.
 * [ember-ast-helpers](https://github.com/cibernox/ember-ast-helpers) ⭐ 40 | 🐛 21 | 🌐 TypeScript | 📅 2022-12-06 - This library is a utility belt to make AST transforms and shield users as much as possible from the nuances of the AST, as it is still private API.
 * [dyfactor](https://github.com/dyfactor/dyfactor) ⭐ 8 | 🐛 3 | 🌐 TypeScript | 📅 2021-10-19 - A platform for running codemods based on runtime information.
 
@@ -190,7 +190,7 @@ to build any web application. It is focused on making you, the developer, as pro
 * [ember-self-focused](https://github.com/linkedin/self-focused/tree/master/packages/ember-self-focused) ⭐ 35 | 🐛 26 | 🌐 JavaScript | 📅 2023-04-26 - Focus on route on transition.
 * [ember-accessibility](https://github.com/coyote-labs/ember-accessibility) ⭐ 32 | 🐛 34 | 🌐 JavaScript | 📅 2026-08-04 - Addon to help identify accessibility violations during development.
 * [ember-component-focus](https://github.com/ember-a11y/ember-component-focus) ⚠️ Archived - A mixin for adding methods to your Ember.js components that help you manage the currently focused element.
-* [ember-a11y-refocus](https://github.com/MelSumner/ember-a11y-refocus) ⭐ 20 | 🐛 6 | 🌐 TypeScript | 📅 2026-02-26 - Provides an unobtrusive navigation narration element for Ember applications.
+* [ember-a11y-refocus](https://github.com/MelSumner/ember-a11y-refocus) ⭐ 20 | 🐛 6 | 🌐 TypeScript | 📅 2026-12-19 - Provides an unobtrusive navigation narration element for Ember applications.
 * [ember-a11y-landmarks](https://github.com/ember-a11y/ember-a11y-landmarks) ⚠️ Archived - Ember.js addon to help with landmark roles for better accessibility.
 * [e-a11y-modal](https://github.com/MelSumner/e-a11y-modal) ⭐ 10 | 🐛 36 | 🌐 JavaScript | 📅 2023-01-12 - A simple modal for accessible Ember.js applications.
 * [ember-steps](https://github.com/rwjblue/ember-steps) ⭐ 4 | 🐛 0 | 🌐 JavaScript | 📅 2018-04-04 - Declarative create wizards, tabbed UIs, and more.
@@ -203,10 +203,10 @@ to build any web application. It is focused on making you, the developer, as pro
 * [ember-django-adapter](https://github.com/dustinfarris/ember-django-adapter) ⭐ 192 | 🐛 20 | 🌐 JavaScript | 📅 2026-09-13 - Ember CLI addon adapter for Django REST Framework.
 * [ember-localforage-adapter](https://github.com/genkgo/ember-localforage-adapter) ⭐ 130 | 🐛 5 | 🌐 JavaScript | 📅 2019-10-31 - Offline usage for Ember Data.
 * [ember-wordpress](https://github.com/oskarrough/ember-wordpress) ⭐ 96 | 🐛 4 | 🌐 JavaScript | 📅 2021-08-30 - The bridge between Ember.js and WordPress.
-* [ember-cloud-firestore-adapter](https://github.com/rmmmp/ember-cloud-firestore-adapter) ⭐ 70 | 🐛 7 | 🌐 TypeScript | 📅 2025-07-08 - Unofficial Ember Data Adapter and Serializer for Cloud Firestore.
+* [ember-cloud-firestore-adapter](https://github.com/rmmmp/ember-cloud-firestore-adapter) ⭐ 71 | 🐛 7 | 🌐 TypeScript | 📅 2025-07-08 - Unofficial Ember Data Adapter and Serializer for Cloud Firestore.
 * [ember-data-hal-9000](https://github.com/201-created/ember-data-hal-9000) ⭐ 39 | 🐛 19 | 🌐 JavaScript | 📅 2024-04-16 - An ember-data compatible ember-cli addon that provides a HAL adapter (HATEOAS).
 * [ninjafire](https://github.com/lineupninja/ninjafire) ⚠️ Archived - An ORM for Firebase written in Typescript.
-* [ember-cli-markdown-resolver](https://github.com/willviles/ember-cli-markdown-resolver) ⭐ 26 | 🐛 2 | 🌐 JavaScript | 📅 2018-07-21 - Ember CLI addon for resolving markdown files in custom folders and retrieving content via a service.
+* [ember-cli-markdown-resolver](https://github.com/willviles/ember-cli-markdown-resolver) ⭐ 27 | 🐛 2 | 🌐 JavaScript | 📅 2018-07-21 - Ember CLI addon for resolving markdown files in custom folders and retrieving content via a service.
 * [ember-indexeddb](https://github.com/mydea/ember-indexeddb) ⭐ 17 | 🐛 28 | 🌐 JavaScript | 📅 2026-02-26 - Utilities & adapter to work with IndexedDB in ember & ember-data.
 * [ember-graphql-adapter](https://github.com/alphasights/ember-graphql-adapter) ⚠️ Archived - GraphQL adapter for Ember Data.
 
@@ -217,15 +217,15 @@ to build any web application. It is focused on making you, the developer, as pro
 
 ### Authentication
 
-* [ember-simple-auth](https://github.com/simplabs/ember-simple-auth) ⭐ 1,902 | 🐛 80 | 🌐 JavaScript | 📅 2026-12-03 - A library for implementing authentication/authorization in Ember.js applications.
+* [ember-simple-auth](https://github.com/simplabs/ember-simple-auth) ⭐ 1,903 | 🐛 81 | 🌐 JavaScript | 📅 2026-12-31 - A library for implementing authentication/authorization in Ember.js applications.
 * [ember-cli-simple-auth-extensions](https://emberobserver.com/categories/ember-cli-simple-auth-extensions)
 * [tori](https://github.com/Vestorly/torii) - A set of clean abstractions for authentication in Ember.js.
 
 ### Automation
 
-* [ember-cli-deploy](https://github.com/ember-cli-deploy/ember-cli-deploy) ⭐ 555 | 🐛 17 | 🌐 JavaScript | 📅 2026-12-01 - A deployment pipeline for Ember CLI apps.
+* [ember-cli-deploy](https://github.com/ember-cli-deploy/ember-cli-deploy) ⭐ 555 | 🐛 21 | 🌐 JavaScript | 📅 2027-01-02 - A deployment pipeline for Ember CLI apps.
 * [ember-cli-release](https://github.com/shipshapecode/ember-cli-release) ⚠️ Archived - Ember CLI addon for versioned release management.
-* [ember-cli-dependency-lint](https://github.com/salsify/ember-cli-dependency-lint) ⭐ 82 | 🐛 15 | 🌐 JavaScript | 📅 2026-06-24 - Lint your app's addon dependencies, making sure you only have one version of each.
+* [ember-cli-dependency-lint](https://github.com/salsify/ember-cli-dependency-lint) ⭐ 81 | 🐛 15 | 🌐 JavaScript | 📅 2026-06-24 - Lint your app's addon dependencies, making sure you only have one version of each.
 * [ember-cli-sri](https://github.com/jonathanKingston/ember-cli-sri) ⚠️ Archived - This plugin is used to generate Subresource Integrity (SRI) hashes for ember applications.
 * [ember-cli-deploy-webhooks](https://github.com/simplabs/ember-cli-deploy-webhooks) ⚠️ Archived - Ember CLI Deploy plugin for calling webhooks during deployments.
 
@@ -270,7 +270,7 @@ to build any web application. It is focused on making you, the developer, as pro
 
 ### Build tools
 
-* [Broccoli](https://github.com/broccolijs/broccoli) ⭐ 3,321 | 🐛 36 | 🌐 JavaScript | 📅 2025-11-17 - Fast, reliable asset pipeline, supporting constant-time rebuilds and compact build definitions.
+* [Broccoli](https://github.com/broccolijs/broccoli) ⭐ 3,319 | 🐛 36 | 🌐 JavaScript | 📅 2025-11-17 - Fast, reliable asset pipeline, supporting constant-time rebuilds and compact build definitions.
 
 ### Charts
 
@@ -281,14 +281,14 @@ to build any web application. It is focused on making you, the developer, as pro
 
 ### CI/CD
 
-* [ember-cli-server-variables](https://github.com/blimmer/ember-cli-server-variables) ⭐ 31 | 🐛 7 | 🌐 JavaScript | 📅 2026-12-01 - An Ember CLI add-on to support adding variables to the generated index.html file's head tag.
+* [ember-cli-server-variables](https://github.com/blimmer/ember-cli-server-variables) ⚠️ Archived - An Ember CLI add-on to support adding variables to the generated index.html file's head tag.
 * [ember-ci](https://github.com/mike-north/ember-ci) ⭐ 26 | 🐛 17 | 🌐 JavaScript | 📅 2026-03-27 - Continuous integration goodies for ember.js apps.
 * [CI with GitHub Actions for Ember Apps](https://crunchingnumbers.live/2020/03/17/ci-with-github-actions-for-ember-apps/) - Reducing CI runtimes with GitHub Actions
 * [CI with GitHub Actions for Ember Apps: Part 2](https://crunchingnumbers.live/2020/08/31/ci-with-github-actions-for-ember-apps-part-2/) - Migrating to v2 actions, lowering runtime cost and continuously deployment
 
 ### Code Splitting
 
-* [ember-engines](https://github.com/ember-engines/ember-engines) ⭐ 483 | 🐛 159 | 🌐 JavaScript | 📅 2026-10-11 - This Ember.js addon implements the functionality described in the Ember.js Engines RFC. Engines allow multiple logical applications to be composed together into a single application from the user's perspective.
+* [ember-engines](https://github.com/ember-engines/ember-engines) ⭐ 483 | 🐛 159 | 🌐 JavaScript | 📅 2026-12-30 - This Ember.js addon implements the functionality described in the Ember.js Engines RFC. Engines allow multiple logical applications to be composed together into a single application from the user's perspective.
 * [ember-cli-lazy-load](https://github.com/duizendnegen/ember-cli-lazy-load) ⭐ 42 | 🐛 8 | 🌐 JavaScript | 📅 2020-09-12 - Support lazily loading your Ember.js app via splitting it up into Bundles.
 * [ember-cli-bundle-loader](https://github.com/MiguelMadero/ember-cli-bundle-loader) ⭐ 23 | 🐛 15 | 🌐 JavaScript | 📅 2022-12-06 - Addon to allow for multiple bundles and do lazy loading.
 * [ember-lazy-mount](https://github.com/buschtoens/ember-lazy-mount) ⭐ 12 | 🐛 8 | 🌐 JavaScript | 📅 2024-10-02 - Allow {{mount}} lazy loading route-less engines.
@@ -307,7 +307,7 @@ to build any web application. It is focused on making you, the developer, as pro
 
 ### Command-line utilities
 
-* [ember-cli-update](https://github.com/ember-cli/ember-cli-update) ⭐ 279 | 🐛 78 | 🌐 JavaScript | 📅 2026-11-30 - Update Ember CLI Ember.js apps, addons and Glimmer.js apps.
+* [ember-cli-update](https://github.com/ember-cli/ember-cli-update) ⭐ 279 | 🐛 79 | 🌐 JavaScript | 📅 2026-12-27 - Update Ember CLI Ember.js apps, addons and Glimmer.js apps.
 * [ember-cli-deprecation-workflow](https://github.com/mixonic/ember-cli-deprecation-workflow) ⭐ 166 | 🐛 30 | 🌐 JavaScript | 📅 2026-06-18 - An addon geared towards making Ember.js upgrades easier by allowing you to work through deprecations without massive console noise.
 
 ### Component addons
@@ -317,7 +317,7 @@ to build any web application. It is focused on making you, the developer, as pro
 
 ### Compression
 
-* [ember-cli-deploy-brotli](https://github.com/mfeckie/ember-cli-deploy-brotli) ⭐ 7 | 🐛 4 | 🌐 JavaScript | 📅 2026-12-01 - Ember.js deploy plugin to support brotli compression.
+* [ember-cli-deploy-brotli](https://github.com/mfeckie/ember-cli-deploy-brotli) ⭐ 7 | 🐛 5 | 🌐 JavaScript | 📅 2026-12-06 - Ember.js deploy plugin to support brotli compression.
 
 ### Content management systems
 
@@ -331,13 +331,13 @@ to build any web application. It is focused on making you, the developer, as pro
 * Observables
   * [ember-rx](https://github.com/alexlafroscia/ember-rx) ⭐ 9 | 🐛 0 | 🌐 JavaScript | 📅 2019-03-19 - RxJS 6 integration for Ember.js.
 * Generators
-  * [ember-concurrency](https://github.com/machty/ember-concurrency) ⭐ 687 | 🐛 64 | 🌐 TypeScript | 📅 2026-09-24 - Ember.js Addon that enables you to write concise, worry-free, cancelable, restartable, asynchronous tasks.
+  * [ember-concurrency](https://github.com/machty/ember-concurrency) ⭐ 687 | 🐛 63 | 🌐 TypeScript | 📅 2026-12-08 - Ember.js Addon that enables you to write concise, worry-free, cancelable, restartable, asynchronous tasks.
   * [ember-master-tab](https://github.com/rhyek/ember-master-tab) ⭐ 11 | 🐛 25 | 🌐 JavaScript | 📅 2026-02-06 - A library that provides a service which helps running a function on only one tab of an Ember application.
 
 ### CSS & etc
 
-* [css-blocks](https://github.com/linkedin/css-blocks) ⭐ 6,278 | 🐛 189 | 🌐 TypeScript | 📅 2023-05-20 - High performance, maintainable stylesheets.
-* [ember-cli-eyeglass](https://github.com/linkedin/eyeglass/tree/master/packages/ember-cli-eyeglass) ⭐ 735 | 🐛 62 | 🌐 TypeScript | 📅 2023-07-18 - This Ember CLI Addon makes it trivial to compile your sass files with eyeglass support via node-sass.
+* [css-blocks](https://github.com/linkedin/css-blocks) ⭐ 6,276 | 🐛 189 | 🌐 TypeScript | 📅 2023-05-20 - High performance, maintainable stylesheets.
+* [ember-cli-eyeglass](https://github.com/linkedin/eyeglass/tree/master/packages/ember-cli-eyeglass) ⭐ 733 | 🐛 62 | 🌐 TypeScript | 📅 2023-07-18 - This Ember CLI Addon makes it trivial to compile your sass files with eyeglass support via node-sass.
 * [ember-component-css](https://github.com/ebryn/ember-component-css) ⭐ 533 | 🐛 55 | 🌐 JavaScript | 📅 2023-03-04 - An Ember CLI addon which allows you to specify styles for individual components.
 * [ember-css-modules](https://github.com/salsify/ember-css-modules) ⭐ 282 | 🐛 92 | 🌐 JavaScript | 📅 2026-05-18 - CSS Modules for ambitious applications.
 * [ember-cli-sass](https://github.com/aexmachina/ember-cli-sass) ⚠️ Archived - Use node-sass to preprocess your ember-cli app's files, with support for sourceMaps and include paths.
@@ -354,7 +354,7 @@ to build any web application. It is focused on making you, the developer, as pro
 
 ### State management
 
-* [ember-changeset](https://github.com/poteto/ember-changeset) ⭐ 425 | 🐛 53 | 🌐 JavaScript | 📅 2026-03-24
+* [ember-changeset](https://github.com/poteto/ember-changeset) ⭐ 425 | 🐛 52 | 🌐 JavaScript | 📅 2026-12-15
 * [ember-state-services](https://github.com/stefanpenner/ember-state-services) ⭐ 223 | 🐛 9 | 🌐 JavaScript | 📅 2021-10-04
 * [ember-buffered-proxy](https://github.com/yapplabs/ember-buffered-proxy) ⭐ 164 | 🐛 13 | 🌐 JavaScript | 📅 2023-03-04
 * [ember-time-machine](https://github.com/offirgolan/ember-time-machine) ⭐ 106 | 🐛 4 | 🌐 JavaScript | 📅 2018-12-02
@@ -367,7 +367,7 @@ to build any web application. It is focused on making you, the developer, as pro
 
 ### Data Management
 
-* [ember-orbit](https://github.com/orbitjs/ember-orbit) ⭐ 318 | 🐛 28 | 🌐 TypeScript | 📅 2026-04-15 - Ember.js data layer built with Orbit.js.
+* [ember-orbit](https://github.com/orbitjs/ember-orbit) ⭐ 317 | 🐛 28 | 🌐 TypeScript | 📅 2026-12-08 - Ember.js data layer built with Orbit.js.
 * [ember-apollo-client](https://github.com/bgentry/ember-apollo-client) ⭐ 279 | 🐛 33 | 🌐 JavaScript | 📅 2026-10-30 - An ember-cli addon for Apollo Client and GraphQL.
 * [ember-data-storefront](https://github.com/embermap/ember-data-storefront) ⭐ 137 | 🐛 54 | 🌐 JavaScript | 📅 2023-03-04 - A collection of APIs that address common data-loading issues.
 * [ember-m3](https://github.com/hjdivad/ember-m3) ⭐ 82 | 🐛 65 | 🌐 JavaScript | 📅 2025-11-21 - This addon provides an alternative model implementation to DS.Model.
@@ -382,10 +382,10 @@ to build any web application. It is focused on making you, the developer, as pro
 
 ### Data validation
 
-* [ember-cp-validations](https://github.com/offirgolan/ember-cp-validations) ⭐ 435 | 🐛 71 | 🌐 JavaScript | 📅 2026-10-28 - Ember.js computed property based validations.
-* [ember-changeset-validations](https://github.com/poteto/ember-changeset-validations/) ⭐ 214 | 🐛 44 | 🌐 JavaScript | 📅 2025-05-01 - Validations for ember-changeset.
-* [ember-model-validator](https://github.com/esbanarango/ember-model-validator) ⭐ 166 | 🐛 15 | 🌐 JavaScript | 📅 2026-10-23 - Add validations to your Ember Data models on an explicit and easy way, without a bunch a validations files around or complicated structure.
-* [ember-validated-form](https://github.com/adfinis-sygroup/ember-validated-form) ⭐ 69 | 🐛 18 | 🌐 JavaScript | 📅 2026-11-13 - Easily create forms with client side validations.
+* [ember-cp-validations](https://github.com/offirgolan/ember-cp-validations) ⭐ 435 | 🐛 71 | 🌐 JavaScript | 📅 2026-12-16 - Ember.js computed property based validations.
+* [ember-changeset-validations](https://github.com/poteto/ember-changeset-validations/) ⭐ 214 | 🐛 43 | 🌐 JavaScript | 📅 2026-12-15 - Validations for ember-changeset.
+* [ember-model-validator](https://github.com/esbanarango/ember-model-validator) ⭐ 167 | 🐛 16 | 🌐 JavaScript | 📅 2026-12-24 - Add validations to your Ember Data models on an explicit and easy way, without a bunch a validations files around or complicated structure.
+* [ember-validated-form](https://github.com/adfinis-sygroup/ember-validated-form) ⭐ 69 | 🐛 18 | 🌐 JavaScript | 📅 2026-12-11 - Easily create forms with client side validations.
 * [ember-line-graph](https://astronomersiva.github.io/ember-line-graph/) - Zero-dependency ember-addon to draw line-charts.
 
 ### Database
@@ -398,7 +398,7 @@ to build any web application. It is focused on making you, the developer, as pro
 
 ### Debugging / Profiling
 
-* [source-map-explorer](https://github.com/danvk/source-map-explorer) ⭐ 3,927 | 🐛 57 | 🌐 TypeScript | 📅 2023-03-14 - Analyze and debug space usage through source maps.
+* [source-map-explorer](https://github.com/danvk/source-map-explorer) ⭐ 3,924 | 🐛 57 | 🌐 TypeScript | 📅 2023-03-14 - Analyze and debug space usage through source maps.
 * [ember-devtools](https://github.com/aexmachina/ember-devtools) ⭐ 158 | 🐛 2 | 🌐 JavaScript | 📅 2019-07-17 - A collection of useful Ember.js debugging functions.
 * [ember-cli-bundle-analyzer](https://github.com/kaliber5/ember-cli-bundle-analyzer) ⭐ 96 | 🐛 7 | 🌐 HTML | 📅 2023-07-18 - An Ember CLI addon to analyze the size and contents of your app's bundled output, using an interactive zoomable treemap.
 * [ember-perf-timeline](https://github.com/ember-best-practices/ember-perf-timeline) ⭐ 96 | 🐛 30 | 🌐 JavaScript | 📅 2022-12-10 - Add performance information to Chrome's Timeline for Ember.js applications.
@@ -415,8 +415,8 @@ to build any web application. It is focused on making you, the developer, as pro
 ### Documentation
 
 * [ember-freestyle](https://github.com/chrislopresto/ember-freestyle) ⭐ 274 | 🐛 35 | 🌐 TypeScript | 📅 2026-07-03 - Ember-freestyle is an Ember.js addon that allows you to quickly create a component explorer for your Ember.js app.
-* [ember-cli-addon-docs](https://github.com/ember-learn/ember-cli-addon-docs) ⭐ 172 | 🐛 88 | 🌐 JavaScript | 📅 2026-09-23 - Easy, beautiful docs for your Ember.js addon.
-* [ember-cli-jsdoc](https://github.com/softlayer/ember-cli-jsdoc) ⭐ 21 | 🐛 10 | 🌐 JavaScript | 📅 2019-11-11 - An Ember.js CLI addon to generate HTML documentation from JSDoc comments in the source code.
+* [ember-cli-addon-docs](https://github.com/ember-learn/ember-cli-addon-docs) ⭐ 172 | 🐛 76 | 🌐 JavaScript | 📅 2026-12-11 - Easy, beautiful docs for your Ember.js addon.
+* [ember-cli-jsdoc](https://github.com/softlayer/ember-cli-jsdoc) ⚠️ Archived - An Ember.js CLI addon to generate HTML documentation from JSDoc comments in the source code.
 
 ### Ember-inspector roadmaps & overview
 
@@ -430,15 +430,15 @@ to build any web application. It is focused on making you, the developer, as pro
 * [ember-feature-flags](https://github.com/kategengler/ember-feature-flags) ⭐ 213 | 🐛 7 | 🌐 JavaScript | 📅 2026-02-07 - An ember-cli addon to provide feature flags.
 * [ember-cli-hot-loader](https://github.com/toranb/ember-cli-hot-loader) ⚠️ Archived - An early look at what hot reloading might be like in the ember ecosystem.
 * [ember-ast-hot-load](https://github.com/lifeart/ember-ast-hot-load) ⭐ 91 | 🐛 25 | 🌐 JavaScript | 📅 2023-10-09 - Universal hot-load addon.
-* [ember-stargate](https://github.com/kaliber5/ember-stargate) ⭐ 69 | 🐛 19 | 🌐 TypeScript | 📅 2026-12-01 - A modern take on using so called "portals" to render things in a different place of the DOM tree than they are logically defined in the app.
-* [ember-asset-loader](https://github.com/ember-engines/ember-asset-loader) ⭐ 34 | 🐛 21 | 🌐 JavaScript | 📅 2023-10-06 - Asset loading support for Ember.js applications.
+* [ember-stargate](https://github.com/kaliber5/ember-stargate) ⭐ 69 | 🐛 19 | 🌐 TypeScript | 📅 2026-12-28 - A modern take on using so called "portals" to render things in a different place of the DOM tree than they are logically defined in the app.
+* [ember-asset-loader](https://github.com/ember-engines/ember-asset-loader) ⭐ 34 | 🐛 20 | 🌐 JavaScript | 📅 2026-12-07 - Asset loading support for Ember.js applications.
 * [ember-cli-build-notifications](https://github.com/pdud/ember-cli-build-notifications) ⭐ 24 | 🐛 13 | 🌐 JavaScript | 📅 2023-05-26 - Notifications when ember-cli has a build error.
-* [ember-named-yields](https://github.com/knownasilya/ember-named-yields) ⭐ 18 | 🐛 1 | 🌐 JavaScript | 📅 2024-05-30 - Named Yields for Ember.js Components.
+* [ember-named-yields](https://github.com/knownasilya/ember-named-yields) ⭐ 17 | 🐛 1 | 🌐 JavaScript | 📅 2024-05-30 - Named Yields for Ember.js Components.
 * [ember-experiments](https://github.com/outdoorsy/ember-experiments) - Experimentation, A/B Split Testing addon for Ember.js.
 
 ### ES6
 
-* [ember-decorators](https://github.com/ember-decorators/ember-decorators) ⭐ 355 | 🐛 38 | 🌐 JavaScript | 📅 2026-12-02 - Useful decorators for Ember.js applications.
+* [ember-decorators](https://github.com/ember-decorators/ember-decorators) ⭐ 355 | 🐛 38 | 🌐 JavaScript | 📅 2026-12-31 - Useful decorators for Ember.js applications.
 * [ember-concurrency-decorators](https://github.com/machty/ember-concurrency-decorators) ⭐ 69 | 🐛 27 | 🌐 TypeScript | 📅 2022-12-10 -  Decorator syntax for declaring/configuring ember-concurrency tasks.
 * [@ember-decorators/argument](https://github.com/ember-decorators/argument) ⭐ 30 | 🐛 19 | 🌐 JavaScript | 📅 2023-12-15 - Decorators for Component and Object arguments in Ember.js.
 * [sparkles-decorators](https://github.com/gossi/sparkles-decorators) ⭐ 2 | 🐛 0 | 🌐 JavaScript | 📅 2019-01-12 - Decorators for Sparkles/Glimmer.js Components.
@@ -461,8 +461,8 @@ to build any web application. It is focused on making you, the developer, as pro
 
 ### Functional programming
 
-* [immutable](https://github.com/facebook/immutable-js) ⭐ 33,012 | 🐛 159 | 🌐 TypeScript | 📅 2026-12-02 - Immutable data collections.
-* [Lazy.js](https://github.com/dtao/lazy.js) ⭐ 5,955 | 🐛 59 | 🌐 JavaScript | 📅 2020-07-15 - Utility library similar to lodash/Underscore but with lazy evaluation, which can translate to superior performance in many cases.
+* [immutable](https://github.com/facebook/immutable-js) ⭐ 33,013 | 🐛 182 | 🌐 TypeScript | 📅 2026-12-28 - Immutable data collections.
+* [Lazy.js](https://github.com/dtao/lazy.js) ⭐ 5,952 | 🐛 61 | 🌐 JavaScript | 📅 2020-07-15 - Utility library similar to lodash/Underscore but with lazy evaluation, which can translate to superior performance in many cases.
 * [Kefir.js](https://github.com/rpominov/kefir) ⭐ 4 | 🐛 0 | 🌐 HTML | 📅 2017-11-05 - Reactive library with focus on high performance and low memory usage.
 * [Bacon.js](http://baconjs.github.io) - Functional reactive programming.
 * [Folktale](http://folktale.origamitower.com) - Suite of libraries for generic functional programming in JavaScript that allows you to write elegant, modular applications with fewer bugs, and more reuse.
@@ -480,7 +480,7 @@ to build any web application. It is focused on making you, the developer, as pro
 
 ### Helpers
 
-* [ember-truth-helpers](https://github.com/jmurphyau/ember-truth-helpers) ⭐ 699 | 🐛 32 | 🌐 TypeScript | 📅 2026-11-11 - Ember.js HTMLBars Helpers for `{{if}}` & `{{unless}}`: not, and, or, eq & is-array.
+* [ember-truth-helpers](https://github.com/jmurphyau/ember-truth-helpers) ⭐ 699 | 🐛 32 | 🌐 TypeScript | 📅 2026-12-22 - Ember.js HTMLBars Helpers for `{{if}}` & `{{unless}}`: not, and, or, eq & is-array.
 * [ember-composable-helpers](https://github.com/DockYard/ember-composable-helpers) ⭐ 629 | 🐛 46 | 🌐 JavaScript | 📅 2024-05-21 - Composable helpers for declarative templating in Ember.js.
 * [ember-route-action-helper](https://github.com/DockYard/ember-route-action-helper) ⭐ 325 | 🐛 35 | 🌐 JavaScript | 📅 2023-01-06 - Bubble closure actions in routes.
 * [ember-promise-helpers](https://github.com/fivetanley/ember-promise-helpers) ⭐ 205 | 🐛 18 | 🌐 JavaScript | 📅 2023-12-01 - Promise-y sugar for your Ember.js templates.
@@ -488,8 +488,8 @@ to build any web application. It is focused on making you, the developer, as pro
 * [ember-math-helpers](https://github.com/shipshapecode/ember-math-helpers) ⭐ 104 | 🐛 12 | 🌐 Handlebars | 📅 2026-02-11 - Ember.js HTMLBars helpers for basic arithmetic.
 * [ember-cli-string-helpers](https://github.com/romulomachado/ember-cli-string-helpers) ⭐ 74 | 🐛 15 | 🌐 TypeScript | 📅 2026-10-28 - Set of the String helpers extracted from DockYard's ember-composable-helpers.
 * [ember-macro-helpers](https://github.com/kellyselden/ember-macro-helpers) ⭐ 62 | 🐛 36 | 🌐 JavaScript | 📅 2021-04-26 - Ember.js macro helpers for making your own fancy macros!
-* [ember-element-helper](https://github.com/tildeio/ember-element-helper) ⭐ 44 | 🐛 8 | 🌐 JavaScript | 📅 2026-11-16 - Dynamic element helper for Glimmer templates.
-* [ember-event-helpers](https://github.com/buschtoens/ember-event-helpers) ⭐ 35 | 🐛 19 | 🌐 JavaScript | 📅 2023-12-15 - Complimentary event template helpers to the `{{on}}` modifier.
+* [ember-element-helper](https://github.com/tildeio/ember-element-helper) ⭐ 44 | 🐛 8 | 🌐 JavaScript | 📅 2026-12-25 - Dynamic element helper for Glimmer templates.
+* [ember-event-helpers](https://github.com/buschtoens/ember-event-helpers) ⭐ 35 | 🐛 18 | 🌐 JavaScript | 📅 2023-12-15 - Complimentary event template helpers to the `{{on}}` modifier.
 * [ember-d3-helpers](https://github.com/LocusEnergy/ember-d3-helpers) ⭐ 34 | 🐛 15 | 🌐 JavaScript | 📅 2022-12-07 - Collection of Ember.js helpers for building composable D3 charts.
 * [ember-render-helpers](https://github.com/buschtoens/ember-render-helpers) ⭐ 22 | 🐛 2 | 🌐 TypeScript | 📅 2026-10-22 - `@ember/render-modifiers` as template helpers.
 * [ember-root-url](https://github.com/ef4/ember-root-url) ⭐ 10 | 🐛 1 | 🌐 JavaScript | 📅 2022-01-25 - A template helper to keep your URLs relative to the app's rootURL.
@@ -502,7 +502,7 @@ to build any web application. It is focused on making you, the developer, as pro
 
 ### Include external JS code
 
-* [ember-auto-import](https://github.com/ef4/ember-auto-import) ⭐ 359 | 🐛 121 | 🌐 TypeScript | 📅 2026-09-24 - Zero config import from npm packages.
+* [ember-auto-import](https://github.com/ef4/ember-auto-import) ⭐ 359 | 🐛 121 | 🌐 TypeScript | 📅 2026-12-11 - Zero config import from npm packages.
 * [ember-browserify](https://github.com/ef4/ember-browserify) ⭐ 172 | 🐛 18 | 🌐 JavaScript | 📅 2021-10-04 - Addon for easily loading CommonJS packages from npm via browserify.
 * [ember-cli-cjs-transform](https://github.com/rwjblue/ember-cli-cjs-transform) ⭐ 48 | 🐛 19 | 🌐 JavaScript | 📅 2021-10-04 - CommonJS imports.
 * [ember-cli-es6-transform](https://github.com/sandydoo/ember-cli-es6-transform) ⚠️ Archived - Import ES6 modules from npm, bower or anywhere else in your app.
@@ -511,12 +511,12 @@ to build any web application. It is focused on making you, the developer, as pro
 
 * [ember-infinity](https://github.com/ember-infinity/ember-infinity) ⭐ 371 | 🐛 31 | 🌐 JavaScript | 📅 2026-11-05 - Simple, flexible Infinite Scroll for Ember CLI Apps.
 * [smoke-and-mirrors](https://github.com/html-next/smoke-and-mirrors) ⭐ 274 | 🐛 1 | 🌐 JavaScript | 📅 2018-09-12 - Ambitious infinite-scroll and svelte rendering for ambitious applications.
-* [vertical-collection](https://github.com/html-next/vertical-collection) ⭐ 180 | 🐛 59 | 🌐 JavaScript | 📅 2026-11-05 - Infinite Scroll and Occlusion at > 60 FPS.
+* [vertical-collection](https://github.com/html-next/vertical-collection) ⭐ 180 | 🐛 58 | 🌐 JavaScript | 📅 2026-11-05 - Infinite Scroll and Occlusion at > 60 FPS.
 
 ### Internalization & Localization
 
-* [ember-intl](https://github.com/ember-intl/ember-intl) ⭐ 438 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-30 - Translate complex messages string. Localized formatting for date/time, number, and relative time.
-* [ember-intl-analyzer](https://github.com/simplabs/ember-intl-analyzer) ⭐ 49 | 🐛 24 | 🌐 JavaScript | 📅 2026-12-02 - Find unused translations in your Ember.js projects.
+* [ember-intl](https://github.com/ember-intl/ember-intl) ⭐ 437 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-14 - Translate complex messages string. Localized formatting for date/time, number, and relative time.
+* [ember-intl-analyzer](https://github.com/simplabs/ember-intl-analyzer) ⭐ 49 | 🐛 24 | 🌐 JavaScript | 📅 2026-12-22 - Find unused translations in your Ember.js projects.
 
 ### Inputs
 
@@ -524,8 +524,8 @@ to build any web application. It is focused on making you, the developer, as pro
 
 ### Job queues
 
-* [ember-lifeline](https://github.com/ember-lifeline/ember-lifeline) ⭐ 237 | 🐛 32 | 🌐 JavaScript | 📅 2026-06-12 - An ember addon for managing the life cycle of asynchronous behavior in your objects.
-* [ember-custom-actions](https://github.com/Exelord/ember-custom-actions) ⭐ 73 | 🐛 14 | 🌐 JavaScript | 📅 2023-07-19 - Custom API actions for Ember.js applications.
+* [ember-lifeline](https://github.com/ember-lifeline/ember-lifeline) ⭐ 236 | 🐛 32 | 🌐 JavaScript | 📅 2026-06-12 - An ember addon for managing the life cycle of asynchronous behavior in your objects.
+* [ember-custom-actions](https://github.com/Exelord/ember-custom-actions) ⭐ 72 | 🐛 14 | 🌐 JavaScript | 📅 2023-07-19 - Custom API actions for Ember.js applications.
 * [ember-data-tasks](https://github.com/knownasilya/ember-data-tasks) ⭐ 25 | 🐛 2 | 🌐 JavaScript | 📅 2019-01-30
 * [ember-pipeline](https://github.com/poteto/ember-pipeline) ⚠️ Archived
 * [ember-concurrency](http://ember-concurrency.com)
@@ -539,7 +539,7 @@ to build any web application. It is focused on making you, the developer, as pro
 
 ### Mad science
 
-* [javascript-algorithms](https://github.com/trekhleb/javascript-algorithms) ⭐ 196,761 | 🐛 445 | 🌐 JavaScript | 📅 2026-07-26 - Algorithms and data structures implemented in JavaScript with explanations and links to further readings.
+* [javascript-algorithms](https://github.com/trekhleb/javascript-algorithms) ⭐ 196,778 | 🐛 469 | 🌐 JavaScript | 📅 2026-07-26 - Algorithms and data structures implemented in JavaScript with explanations and links to further readings.
 * [ember-elm](https://github.com/nucleartide/ember-elm) ⭐ 56 | 🐛 30 | 🌐 JavaScript | 📅 2022-12-09 - Write Elm in your Ember.js app.
 
 ### Math
@@ -549,7 +549,7 @@ to build any web application. It is focused on making you, the developer, as pro
 
 ### Metrics
 
-* [ember-metrics](https://github.com/poteto/ember-metrics) ⭐ 366 | 🐛 39 | 🌐 TypeScript | 📅 2026-11-02 - Send data to multiple analytics services without re-implementing new API.
+* [ember-metrics](https://github.com/poteto/ember-metrics) ⭐ 366 | 🐛 34 | 🌐 TypeScript | 📅 2026-12-21 - Send data to multiple analytics services without re-implementing new API.
 * [ember-user-activity](https://github.com/elwayman02/ember-user-activity) ⭐ 111 | 🐛 42 | 🌐 JavaScript | 📅 2025-11-18 - Ember.js Addon for tracking user activity & idling.
 
 ### Minifiers
@@ -559,25 +559,25 @@ to build any web application. It is focused on making you, the developer, as pro
 
 ### Miscellaneous
 
-* [ember data model maker](https://github.com/andycrum/ember-data-model-maker/) ⭐ 150 | 🐛 7 | 🌐 JavaScript | 📅 2016-06-13 - Ember Data Model Maker (EDMM).
+* [ember data model maker](https://github.com/andycrum/ember-data-model-maker/) ⭐ 149 | 🐛 7 | 🌐 JavaScript | 📅 2016-06-13 - Ember Data Model Maker (EDMM).
 * [diagonal routes](https://alexspeller.com/ember-diagonal/) - See what route structure, templates and route hooks are for a given ember route definition.
 
 ### Mobile
 
 * [corber](https://github.com/isleofcode/corber) ⭐ 328 | 🐛 25 | 🌐 JavaScript | 📅 2023-03-24 - Tooling for cordova and crosswalk hybrid applications built with Ember.js.
 * [glimmer-native](https://github.com/bakerac4/glimmer-native) ⭐ 76 | 🐛 22 | 🌐 TypeScript | 📅 2025-09-29 - Have you ever wanted to use Ember.js/Glimmer.js to create a native mobile app? Well now you can!
-* [ember-responsive](https://github.com/freshbooks/ember-responsive) ⭐ 41 | 🐛 46 | 🌐 JavaScript | 📅 2026-11-25 - Easy responsive layouts with Ember.js.
-* [ember-mobile-menu](https://github.com/nickschot/ember-mobile-menu) ⭐ 36 | 🐛 36 | 🌐 JavaScript | 📅 2026-12-02 - Draggable sidebar specifically tailored to mobile devices.
+* [ember-responsive](https://github.com/freshbooks/ember-responsive) ⭐ 41 | 🐛 47 | 🌐 JavaScript | 📅 2026-11-25 - Easy responsive layouts with Ember.js.
+* [ember-mobile-menu](https://github.com/nickschot/ember-mobile-menu) ⭐ 36 | 🐛 38 | 🌐 JavaScript | 📅 2026-12-23 - Draggable sidebar specifically tailored to mobile devices.
 * [ember-mobile-core](https://github.com/nickschot/ember-mobile-core) ⭐ 11 | 🐛 4 | 🌐 JavaScript | 📅 2020-03-20 - Provides a pan recognizer and some utils for the ember-mobile-\* addons.
 * [ember-mobile-bar](https://github.com/nickschot/ember-mobile-bar) ⭐ 6 | 🐛 3 | 🌐 JavaScript | 📅 2018-09-06 - Managed fixed (tool)bars with mobile app-like behaviour.
-* [ember-mobile-pane](https://github.com/nickschot/ember-mobile-pane) ⭐ 4 | 🐛 6 | 🌐 JavaScript | 📅 2026-12-01 - Mobile layout ember-mobile-pane.
+* [ember-mobile-pane](https://github.com/nickschot/ember-mobile-pane) ⭐ 4 | 🐛 6 | 🌐 JavaScript | 📅 2026-12-22 - Mobile layout ember-mobile-pane.
 
 ### Modifiers
 
-* [ember-render-modifiers](https://github.com/emberjs/ember-render-modifiers) ⭐ 86 | 🐛 14 | 🌐 TypeScript | 📅 2026-11-02 - Implements did-insert / did-update / will-destroy modifiers for RFC #415.
+* [ember-render-modifiers](https://github.com/emberjs/ember-render-modifiers) ⭐ 86 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-02 - Implements did-insert / did-update / will-destroy modifiers for RFC #415.
 * [ember-ref-modifier](https://github.com/lifeart/ember-ref-modifier) ⚠️ Archived - An implementation of the `{{ref}}` element modifier.
 * [ember-functional-modifiers](https://github.com/spencer516/ember-functional-modifiers) ⭐ 39 | 🐛 6 | 🌐 JavaScript | 📅 2026-04-15 - Functional Modifiers for Ember.js.
-* [ember-style-modifier](https://github.com/jelhan/ember-style-modifier) ⭐ 38 | 🐛 12 | 🌐 JavaScript | 📅 2026-12-01 - This addon provides a {{style}} element modifier to set element's style.
+* [ember-style-modifier](https://github.com/jelhan/ember-style-modifier) ⭐ 38 | 🐛 14 | 🌐 JavaScript | 📅 2026-12-31 - This addon provides a {{style}} element modifier to set element's style.
 * [ember-on-modifier](https://github.com/buschtoens/ember-on-modifier) ⭐ 36 | 🐛 41 | 🌐 JavaScript | 📅 2022-12-10 - An implementation of the `{{on}}` element modifier shown in the Modifiers RFC #353.
 * [ember-simple-animate](https://github.com/abhilashlr/ember-simple-animate) ⭐ 8 | 🐛 44 | 🌐 JavaScript | 📅 2022-12-09 - Simple ember animate addon for CSS based animations.
 * [ember-css-vars](https://github.com/luxferresum/ember-css-vars) ⭐ 4 | 🐛 24 | 🌐 JavaScript | 📅 2022-12-10 - A ember modifier to apply css variables. This gives a save way to expose data from JavaScript to css.
@@ -589,7 +589,7 @@ to build any web application. It is focused on making you, the developer, as pro
 
 ### Payments
 
-* [ember-credit-card](https://github.com/esbanarango/ember-credit-card) ⭐ 100 | 🐛 21 | 🌐 JavaScript | 📅 2022-12-10 - "make your credit card form dreamy in one line of code".
+* [ember-credit-card](https://github.com/esbanarango/ember-credit-card) ⭐ 101 | 🐛 21 | 🌐 JavaScript | 📅 2022-12-10 - "make your credit card form dreamy in one line of code".
 
 ### Polyfills
 
@@ -615,7 +615,7 @@ to build any web application. It is focused on making you, the developer, as pro
 
 * [ember-parachute](https://github.com/offirgolan/ember-parachute) ⭐ 195 | 🐛 14 | 🌐 JavaScript | 📅 2024-06-21 - Improved Query Params for Ember.js.
 * [ember-href-to](https://github.com/intercom/ember-href-to) ⚠️ Archived - A lightweight alternative to {{link-to}}.
-* [ember-query-params-service](https://github.com/NullVoxPopuli/ember-query-params-service) ⭐ 58 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-30 - Do you have controllers that *only* parse query params?
+* [ember-query-params-service](https://github.com/NullVoxPopuli/ember-query-params-service) ⭐ 58 | 🐛 17 | 🌐 TypeScript | 📅 2026-12-28 - Do you have controllers that *only* parse query params?
 
 ### Real-time
 
@@ -633,14 +633,14 @@ to build any web application. It is focused on making you, the developer, as pro
 
 ### Security
 
-* [ember-can](https://github.com/minutebase/ember-can) ⭐ 270 | 🐛 14 | 🌐 JavaScript | 📅 2025-04-25 - Simple [authorisation addon](http://ember-can.com) for Ember.js apps.
+* [ember-can](https://github.com/minutebase/ember-can) ⭐ 269 | 🐛 14 | 🌐 JavaScript | 📅 2025-04-25 - Simple [authorisation addon](http://ember-can.com) for Ember.js apps.
 * [ember-permissions](https://github.com/Bagaar/ember-permissions) ⭐ 14 | 🐛 3 | 🌐 TypeScript | 📅 2024-09-23 - Permission management for Ember applications.
 
 ### Service Workers
 
 * [ember-service-worker](https://github.com/DockYard/ember-service-worker) ⭐ 234 | 🐛 56 | 🌐 JavaScript | 📅 2023-10-24 - A pluggable approach to Service Workers for Ember.js.
 * [ember-service-worker-asset-cache](https://github.com/DockYard/ember-service-worker-asset-cache) ⭐ 28 | 🐛 7 | 🌐 JavaScript | 📅 2021-10-19 - An Ember.js Service Worker plugin that caches an Ember.js app's asset files.
-* [ember-service-worker-update-notify](https://github.com/topaxi/ember-service-worker-update-notify) ⭐ 28 | 🐛 28 | 🌐 JavaScript | 📅 2024-04-30 - Update notification for service workers.
+* [ember-service-worker-update-notify](https://github.com/topaxi/ember-service-worker-update-notify) ⭐ 27 | 🐛 28 | 🌐 JavaScript | 📅 2024-04-30 - Update notification for service workers.
 * [ember-service-worker-index](https://github.com/DockYard/ember-service-worker-index) ⭐ 20 | 🐛 5 | 🌐 JavaScript | 📅 2026-03-27 - An Ember.js Service Worker plugin that caches the index.html file.
 * [ember-cli-workbox](https://github.com/BBVAEngineering/ember-cli-workbox/) ⭐ 18 | 🐛 25 | 🌐 JavaScript | 📅 2024-07-30 - Offline caching as a progressive enhancement using service workers.
 * [ember-service-worker-cache-fallback](https://github.com/DockYard/ember-service-worker-cache-fallback) ⭐ 15 | 🐛 1 | 🌐 JavaScript | 📅 2019-10-31 - An Ember.js Service Worker plugin that resorts to a cached fallback version when the network request fails.
@@ -655,7 +655,7 @@ to build any web application. It is focused on making you, the developer, as pro
 
 ### SSR / Server Side Rendering
 
-* [ember-fastboot](https://github.com/ember-fastboot/ember-cli-fastboot) ⭐ 848 | 🐛 144 | 🌐 JavaScript | 📅 2026-09-11 - Server-side rendering for Ember.js apps.
+* [ember-fastboot](https://github.com/ember-fastboot/ember-cli-fastboot) ⭐ 848 | 🐛 145 | 🌐 JavaScript | 📅 2026-09-11 - Server-side rendering for Ember.js apps.
 * [glimmer-ssr-test](https://github.com/josemarluedke/glimmer-ssr-test) - Making a Glimmer.js app be rendered in the server.
 
 ### Static site generators & SEO
@@ -670,20 +670,20 @@ to build any web application. It is focused on making you, the developer, as pro
 
 ### Templating
 
-* [Emblem.js](https://github.com/machty/emblem.js/) ⭐ 1,033 | 🐛 25 | 🌐 JavaScript | 📅 2021-03-28 - Ember.js-friendly, indented syntax alternative for Handlebars.js.
+* [Emblem.js](https://github.com/machty/emblem.js/) ⭐ 1,035 | 🐛 25 | 🌐 JavaScript | 📅 2021-03-28 - Ember.js-friendly, indented syntax alternative for Handlebars.js.
 * [ember-template-component-import](https://github.com/crashco/ember-template-component-import) ⚠️ Archived - This addon allows you to use import-style syntax to create local bindings to a component within a template file.
 * [ember-cli-jsx-templates](https://github.com/lifeart/ember-cli-jsx-templates) ⭐ 15 | 🐛 20 | 🌐 JavaScript | 📅 2022-12-10 - TSX/JSX support for ember templates.
 
 ### Testing
 
-* [ember-exam](https://github.com/trentmwillis/ember-exam) ⭐ 290 | 🐛 30 | 🌐 JavaScript | 📅 2026-11-30 - Run your tests with randomization, splitting, and parallelization for beautiful tests.
+* [ember-exam](https://github.com/trentmwillis/ember-exam) ⭐ 290 | 🐛 28 | 🌐 JavaScript | 📅 2026-12-27 - Run your tests with randomization, splitting, and parallelization for beautiful tests.
 * [ember-cli-page-object](https://github.com/san650/ember-cli-page-object) ⭐ 275 | 🐛 31 | 🌐 TypeScript | 📅 2025-10-27 - This ember-cli addon eases the construction of page objects on your acceptance and integration tests.
-* [ember-test-selectors](https://github.com/simplabs/ember-test-selectors) ⭐ 262 | 🐛 17 | 🌐 JavaScript | 📅 2026-12-02 - Enabling better element selectors in Ember.js tests.
-* [ember-qunit](https://github.com/emberjs/ember-qunit) ⭐ 258 | 🐛 31 | 🌐 JavaScript | 📅 2026-11-17 - QUnit test helpers for Ember.js.
-* [ember-cli-code-coverage](https://github.com/kategengler/ember-cli-code-coverage) ⭐ 195 | 🐛 50 | 🌐 JavaScript | 📅 2024-09-24 - Code coverage for ember apps using Istanbul.
+* [ember-test-selectors](https://github.com/simplabs/ember-test-selectors) ⭐ 261 | 🐛 17 | 🌐 JavaScript | 📅 2026-12-31 - Enabling better element selectors in Ember.js tests.
+* [ember-qunit](https://github.com/emberjs/ember-qunit) ⭐ 258 | 🐛 31 | 🌐 JavaScript | 📅 2026-12-08 - QUnit test helpers for Ember.js.
+* [ember-cli-code-coverage](https://github.com/kategengler/ember-cli-code-coverage) ⭐ 194 | 🐛 50 | 🌐 JavaScript | 📅 2024-09-24 - Code coverage for ember apps using Istanbul.
 * [ember-cli-mocha](https://github.com/ember-cli/ember-cli-mocha) ⚠️ Archived - Mocha and Chai tests for ember-cli applications.
-* [ember-percy](https://github.com/percy/ember-percy) ⭐ 72 | 🐛 10 | 🌐 JavaScript | 📅 2026-12-01 - Ember.js addon for visual regression testing with Percy.
-* [ember-window-mock](https://github.com/kaliber5/ember-window-mock) ⭐ 64 | 🐛 16 | 🌐 TypeScript | 📅 2026-12-02 - Use window global as an Ember.js service that can be mocked in tests.
+* [ember-percy](https://github.com/percy/ember-percy) ⭐ 71 | 🐛 12 | 🌐 JavaScript | 📅 2026-12-31 - Ember.js addon for visual regression testing with Percy.
+* [ember-window-mock](https://github.com/kaliber5/ember-window-mock) ⭐ 63 | 🐛 16 | 🌐 TypeScript | 📅 2026-12-19 - Use window global as an Ember.js service that can be mocked in tests.
 * [ember-sinon](https://github.com/csantero/ember-sinon) ⭐ 63 | 🐛 8 | 🌐 JavaScript | 📅 2023-12-14 - Ember CLI addon adding support for sinon.js.
 * [ember-cli-yadda](https://github.com/albertjan/ember-cli-yadda) ⭐ 42 | 🐛 19 | 🌐 JavaScript | 📅 2023-03-05 - Write cucumber specs for ember-cli applications.
 * [ember-cli-addon-tests](https://github.com/tomdale/ember-cli-addon-tests) ⭐ 30 | 🐛 41 | 🌐 JavaScript | 📅 2020-09-11 - Test helpers for testing Ember CLI addons inside the context of a real Ember.js app.
@@ -704,29 +704,29 @@ to build any web application. It is focused on making you, the developer, as pro
 
 ### TypeScript
 
-* [ember-cli-typescript](https://github.com/typed-ember/ember-cli-typescript) ⭐ 357 | 🐛 18 | 🌐 TypeScript | 📅 2024-07-02 - Use TypeScript in your Ember.js apps!
+* [ember-cli-typescript](https://github.com/typed-ember/ember-cli-typescript) ⭐ 356 | 🐛 18 | 🌐 TypeScript | 📅 2024-07-02 - Use TypeScript in your Ember.js apps!
 * [ember-typings](https://github.com/typed-ember/ember-typings) ⚠️ Archived - Typescript type definitions for ember.js.
 * [ember-typescript-utils](https://github.com/happycollision/ember-typescript-utils) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2018-10-06 - Utility functions built around Typescript and Ember.js.
 
 ### UI libs
 
-* [Nomad UI](https://github.com/hashicorp/nomad/tree/master/ui) ⭐ 17,137 | 🐛 1,661 | 🌐 Go | 📅 2026-12-01
+* [Nomad UI](https://github.com/hashicorp/nomad/tree/master/ui) ⭐ 17,203 | 🐛 1,748 | 🌐 Go | 📅 2027-01-01
 * [ember-paper](https://github.com/miguelcobain/ember-paper) ⭐ 872 | 🐛 205 | 🌐 JavaScript | 📅 2026-07-27 - The Ember.js approach to Material Design.
 * [Semantic-UI-Ember](https://github.com/Semantic-Org/Semantic-UI-Ember) ⭐ 323 | 🐛 52 | 🌐 JavaScript | 📅 2022-12-07 - This is the official Ember.js library for the Semantic-UI modules.
 * [Flexi](https://github.com/html-next/flexi) ⭐ 217 | 🐛 13 | 🌐 JavaScript | 📅 2024-11-01
-* [Frontile](https://github.com/josemarluedke/frontile) ⭐ 59 | 🐛 10 | 🌐 TypeScript | 📅 2026-12-02 - Frontile aims to provide the legos (components, helpers, modifiers, and styles) necessary for building consistent and powerful Ember.js apps.
-* [ember-elements](https://github.com/dunkinbase/ember-elements) ⭐ 55 | 🐛 16 | 🌐 TypeScript | 📅 2023-10-28 - [a UI toolkit in Ember](https://dunkinbase.github.io/ember-elements/)
+* [Frontile](https://github.com/josemarluedke/frontile) ⭐ 59 | 🐛 8 | 🌐 TypeScript | 📅 2026-12-23 - Frontile aims to provide the legos (components, helpers, modifiers, and styles) necessary for building consistent and powerful Ember.js apps.
+* [ember-elements](https://github.com/dunkinbase/ember-elements) ⭐ 54 | 🐛 16 | 🌐 TypeScript | 📅 2023-10-28 - [a UI toolkit in Ember](https://dunkinbase.github.io/ember-elements/)
 * [ember-ghost-casper-template](https://github.com/stonecircle/ember-ghost-casper-template) ⭐ 40 | 🐛 17 | 🌐 JavaScript | 📅 2026-09-18 - A static site version of the default personal blogging theme for Ghost.
 * [ember-cli-uniq](https://github.com/uniplaces/ember-cli-uniq/) ⭐ 3 | 🐛 2 | 🌐 JavaScript | 📅 2025-02-07 - Default components for Ember.js that implement the Uniplaces Design System.
-* [ember-element-ui](https://github.com/aalasolutions/ember-element-ui) ⭐ 0 | 🐛 0 | 🌐 JavaScript | 📅 2023-06-06 - Provides element-ui for ember.
+* [ember-element-ui](https://github.com/aalasolutions/ember-element-ui) ⚠️ Archived - Provides element-ui for ember.
 * [ember-bootstrap](http://www.ember-bootstrap.com/) - Provides a collection of native Ember.js components that mimic the original Bootstrap plugins and components in an ember friendly way.
 * [ember-radical](https://github.com/healthsparq/ember-radical) - Feather light, fully accessible DDAU component library for your Ember.js apps.
 
 ### UI components
 
-* [ember-power-select](https://github.com/cibernox/ember-power-select) ⭐ 537 | 🐛 81 | 🌐 TypeScript | 📅 2026-11-21 - The extensible select component built for ember.
+* [ember-power-select](https://github.com/cibernox/ember-power-select) ⭐ 537 | 🐛 81 | 🌐 TypeScript | 📅 2026-12-12 - The extensible select component built for ember.
 * [ember-burger-menu](https://github.com/offirgolan/ember-burger-menu) ⭐ 273 | 🐛 32 | 🌐 JavaScript | 📅 2025-12-01 - An off-canvas sidebar component with a collection of animations and styles using CSS transitions.
-* [ember-basic-dropdown](https://github.com/cibernox/ember-basic-dropdown) ⭐ 157 | 🐛 28 | 🌐 TypeScript | 📅 2026-11-28 - The basic dropdown you ember app needs.
+* [ember-basic-dropdown](https://github.com/cibernox/ember-basic-dropdown) ⭐ 157 | 🐛 29 | 🌐 TypeScript | 📅 2026-12-12 - The basic dropdown you ember app needs.
 * [ember-flatpickr](https://github.com/shipshapecode/ember-flatpickr) ⭐ 107 | 🐛 20 | 🌐 JavaScript | 📅 2026-08-07 - An Ember.js addon that wraps the Flatpickr date picker.
 * [ember-drag-sort](https://github.com/kaliber5/ember-drag-sort) ⭐ 92 | 🐛 13 | 🌐 JavaScript | 📅 2026-06-18 - A sortable list component with support for multiple and nested lists.
 * [ember-perfect-scroll](https://github.com/imanhodjaev/ember-perfect-scroll) ⚠️ Archived - Perfect scroll component as an Ember cli addon.
@@ -772,18 +772,18 @@ to build any web application. It is focused on making you, the developer, as pro
 
 ### Resources
 
-* [Front-End Performance Checklist](https://github.com/thedaviddias/Front-End-Performance-Checklist) ⭐ 17,394 | 🐛 2 | 📅 2026-12-01
+* [Front-End Performance Checklist](https://github.com/thedaviddias/Front-End-Performance-Checklist) ⭐ 17,407 | 🐛 4 | 📅 2026-12-31
 * [Ember.js approval requirements](https://gist.github.com/PoslinskiNet/2d7a05944ca3c468440a0faea153062b)
 
 ### Articles
 
-* [A collection of links that summarize EmberConf 2016](https://github.com/poteto/emberconf-2016) ⭐ 270 | 🐛 1 | 📅 2016-04-22
+* [A collection of links that summarize EmberConf 2016](https://github.com/poteto/emberconf-2016) ⭐ 271 | 🐛 1 | 📅 2016-04-22
 
-* [A collection of links that summarize EmberConf 2015](https://github.com/poteto/emberconf-2015) ⭐ 246 | 🐛 0 | 📅 2015-03-23
+* [A collection of links that summarize EmberConf 2015](https://github.com/poteto/emberconf-2015) ⭐ 247 | 🐛 0 | 📅 2015-03-23
 
 * [Error Handling](https://github.com/pixelhandler/ember-jsonapi-resources/wiki/Error-Handling) ⚠️ Archived
 
-* [A collection of links that summarize EmberConf 2017](https://github.com/poteto/emberconf-2017) ⭐ 100 | 🐛 2 | 🌐 JavaScript | 📅 2017-04-20
+* [A collection of links that summarize EmberConf 2017](https://github.com/poteto/emberconf-2017) ⭐ 101 | 🐛 2 | 🌐 JavaScript | 📅 2017-04-20
 
 * [A collection of links that summarize EmberConf 2018](https://github.com/nucleartide/emberconf-2018) ⭐ 57 | 🐛 0 | 📅 2018-08-26
 
@@ -1165,7 +1165,7 @@ to build any web application. It is focused on making you, the developer, as pro
 
 ### Books
 
-* [Pragmatic, balanced FP in JavaScript](https://github.com/getify/Functional-Light-JS) ⭐ 16,716 | 🐛 27 | 🌐 JavaScript | 📅 2023-12-26
+* [Pragmatic, balanced FP in JavaScript](https://github.com/getify/Functional-Light-JS) ⭐ 16,714 | 🐛 27 | 🌐 JavaScript | 📅 2023-12-26
 * [A deep dive into the Ember.js runloop](https://github.com/eoinkelly/ember-runloop-handbook) ⭐ 365 | 🐛 0 | 🌐 JavaScript | 📅 2019-05-20
 * [The Shortest Ember.js Book](https://github.com/ember-learn/the-shortest-ember-book) ⭐ 38 | 🐛 7 | 🌐 CSS | 📅 2026-02-17
 * [Developing an Ember.js Edge](https://gumroad.com/l/xlsx)
@@ -1203,7 +1203,7 @@ to build any web application. It is focused on making you, the developer, as pro
 
 ### Community
 
-* [GitHub issues](https://github.com/emberjs/ember.js/issues) ⭐ 22,568 | 🐛 289 | 🌐 JavaScript | 📅 2026-12-03
+* [GitHub issues](https://github.com/emberjs/ember.js/issues) ⭐ 22,574 | 🐛 322 | 🌐 JavaScript | 📅 2027-01-02
 * [Forum](http://discuss.emberjs.com/)
 * [Reddit](https://www.reddit.com/r/emberjs/)
 * [Slack](https://embercommunity.slack.com)
@@ -1246,28 +1246,28 @@ to build any web application. It is focused on making you, the developer, as pro
 
 ### Examples
 
-* [Vault](https://github.com/hashicorp/vault/tree/master/ui/app) ⭐ 36,586 | 🐛 1,503 | 🌐 Go | 📅 2026-12-03 - A Tool for Managing Secrets (Hashicorp).
+* [Vault](https://github.com/hashicorp/vault/tree/master/ui/app) ⭐ 36,720 | 🐛 1,568 | 🌐 Go | 📅 2026-12-21 - A Tool for Managing Secrets (Hashicorp).
 * [HospitalRun](https://github.com/HospitalRun/hospitalrun-frontend) ⚠️ Archived - Ember.js front end for HospitalRun [hospitalrun.io](http://hospitalrun.io/).
-* [Rust Package Registry](https://github.com/rust-lang/crates.io) ⭐ 3,783 | 🐛 115 | 🌐 Rust | 📅 2026-12-02 - [crates.io](https://crates.io)
-* [documize.com](https://github.com/documize/community) ⭐ 2,423 | 🐛 48 | 🌐 JavaScript | 📅 2026-05-18
+* [Rust Package Registry](https://github.com/rust-lang/crates.io) ⭐ 3,832 | 🐛 131 | 🌐 Rust | 📅 2027-01-02 - [crates.io](https://crates.io)
+* [documize.com](https://github.com/documize/community) ⚠️ Archived
 * [Ghost Admin Client](https://github.com/TryGhost/Ghost-Admin) ⚠️ Archived
-* [Rancher](https://github.com/rancher/ui) ⭐ 626 | 🐛 16 | 🌐 JavaScript | 📅 2026-11-24 - [Rancher](http://rancher.com) is enterprise management for Kubernetes.
-* [Travis CI](https://github.com/travis-ci/travis-web) ⭐ 610 | 🐛 90 | 🌐 JavaScript | 📅 2026-11-23 - The Ember.js web client for [Travis CI](https://travis-ci.org/).
-* [skylines-project](https://github.com/skylines-project/skylines/tree/master/ember) ⭐ 410 | 🐛 79 | 🌐 Python | 📅 2026-12-02 - Live tracking, flight database and competition framework.
+* [Rancher](https://github.com/rancher/ui) ⭐ 626 | 🐛 16 | 🌐 JavaScript | 📅 2026-12-16 - [Rancher](http://rancher.com) is enterprise management for Kubernetes.
+* [Travis CI](https://github.com/travis-ci/travis-web) ⭐ 609 | 🐛 90 | 🌐 JavaScript | 📅 2026-12-23 - The Ember.js web client for [Travis CI](https://travis-ci.org/).
+* [skylines-project](https://github.com/skylines-project/skylines/tree/master/ember) ⭐ 411 | 🐛 57 | 🌐 Python | 📅 2027-01-02 - Live tracking, flight database and competition framework.
 * [A list of open source Ember.js apps](https://github.com/EmberSherpa/open-source-ember-apps) ⭐ 236 | 🐛 1 | 📅 2021-04-29
 * [emberclear](https://github.com/NullVoxPopuli/emberclear) ⭐ 198 | 🐛 176 | 🌐 TypeScript | 📅 2026-11-29 - Encrypted Chat. No History. No Logs.  + MU & TS.
 * [Ember.js RealWorld Implementation](https://github.com/gothinkster/ember-realworld) ⭐ 176 | 🐛 22 | 🌐 JavaScript | 📅 2023-05-28 - Ember.js codebase containing real world examples (CRUD, auth, advanced patterns, etc) that adheres to the RealWorld spec and API.
-* [Super Rentals](https://github.com/ember-learn/super-rentals) ⭐ 174 | 🐛 7 | 🌐 JavaScript | 📅 2026-12-02 - Super Rentals is a good starter project to get acclimated to the Ember.js way of doing things.
+* [Super Rentals](https://github.com/ember-learn/super-rentals) ⭐ 174 | 🐛 7 | 🌐 JavaScript | 📅 2026-12-17 - Super Rentals is a good starter project to get acclimated to the Ember.js way of doing things.
 * [ember-osf-web](https://github.com/CenterForOpenScience/ember-osf-web) ⚠️ Archived - Ember.js front-end for the Open Science Framework.
-* [ember-styleguide](https://github.com/ember-learn/ember-styleguide) ⭐ 80 | 🐛 44 | 🌐 JavaScript | 📅 2026-12-01
-* [API Docs](https://github.com/ember-learn/ember-api-docs) ⭐ 75 | 🐛 62 | 🌐 JavaScript | 📅 2026-12-02 - This application was built to display our versioned API docs.
+* [ember-styleguide](https://github.com/ember-learn/ember-styleguide) ⭐ 80 | 🐛 44 | 🌐 JavaScript | 📅 2026-12-29
+* [API Docs](https://github.com/ember-learn/ember-api-docs) ⭐ 75 | 🐛 63 | 🌐 JavaScript | 📅 2026-12-26 - This application was built to display our versioned API docs.
 * [New York City Census Reporting Tool](https://github.com/NYCPlanning/labs-factfinder) ⭐ 44 | 🐛 82 | 🌐 JavaScript | 📅 2026-08-20
 * [octane-ecommerce](https://github.com/betocantu93/octane-ecommerce) ⭐ 24 | 🐛 24 | 🌐 JavaScript | 📅 2022-12-10 - Ember Octane + FastBoot + Algolia + PayPal + Formspree ([s](https://docs.google.com/presentation/d/1YaG26Fj-tVjyFV8LvQJkfIH89-HYdkfHfhdRz3bC2-k/edit#slide=id.g56ccd9a7f0_0_33), [v](https://www.youtube.com/watch?v=KnkWs18V9dA\&feature=youtu.be), [d](https://octane-ecommerce.herokuapp.com/)).
 * [guides-app](https://github.com/ember-learn/guides-app) ⚠️ Archived - Replacement for emberjs/guides and the Ember.js Guides.
 * [Simple contact manager demo app for ember-orbit](https://github.com/cerebris/peeps-ember-orbit) ⭐ 16 | 🐛 0 | 🌐 JavaScript | 📅 2019-01-14
 * [A wild tomster appears](https://github.com/scudco/tomsweeper) ⭐ 16 | 🐛 6 | 🌐 JavaScript | 📅 2026-04-15
 * [Builds](https://github.com/ember-learn/builds) ⚠️ Archived - This is the application that the Ember.js team built to display our various release channels.
-* [PIX](https://github.com/1024pix/pix-editor) ⭐ 7 | 🐛 7 | 🌐 JavaScript | 📅 2026-12-03 - PIX.
+* [PIX](https://github.com/1024pix/pix-editor) ⭐ 7 | 🐛 9 | 🌐 JavaScript | 📅 2027-01-01 - PIX.
 * [ember-graphql-examples](https://github.com/chadian/ember-graphql-examples) ⭐ 5 | 🐛 0 | 🌐 JavaScript | 📅 2018-10-12 - Examples of using GraphQL in Ember.js.
 * [ember-monorepo-demo](https://github.com/lennyburdette/ember-monorepo-demo) ⭐ 5 | 🐛 0 | 🌐 JavaScript | 📅 2018-10-18
 * [An ember integration for building visual programming editors with blockly.](https://github.com/Program-AR/ember-blockly) ⭐ 4 | 🐛 24 | 🌐 JavaScript | 📅 2023-03-04
@@ -1284,7 +1284,7 @@ to build any web application. It is focused on making you, the developer, as pro
 
 * [breethe-client](https://github.com/simplabs/breethe-client) ⚠️ Archived - Air Quality Data for Locations around the World.
 * [glimmer-hn-pwa](https://github.com/mhadaily/glimmer-hn-pwa) ⭐ 28 | 🐛 0 | 🌐 HTML | 📅 2020-07-15 - A Demonstration Of Hacker News Progressive Web App Powered By Glimmer.js.
-* [glimmer-synth](https://github.com/jimenglish81/glimmer-synth) ⭐ 14 | 🐛 4 | 🌐 TypeScript | 📅 2017-08-15 - Synthesizer built using WebAudio and Glimmer.js.
+* [glimmer-synth](https://github.com/jimenglish81/glimmer-synth) ⭐ 13 | 🐛 4 | 🌐 TypeScript | 📅 2017-08-15 - Synthesizer built using WebAudio and Glimmer.js.
 * [Glimmeroids](https://github.com/t-sauer/Glimmeroids) ⭐ 12 | 🐛 1 | 🌐 TypeScript | 📅 2018-02-24 - Asteroids implementation using Glimmer.js.
 * [glimmer-live-chat](https://github.com/rajasegar/glimmer-live-chat) ⭐ 12 | 🐛 0 | 🌐 TypeScript | 📅 2018-09-06 - A Live chat application crafted using Glimmer.js.
 * [vorfreude](https://github.com/chadian/vorfreude) ⭐ 7 | 🐛 15 | 🌐 TypeScript | 📅 2023-10-07 - When you can't wait but have to.
@@ -1397,7 +1397,7 @@ to build any web application. It is focused on making you, the developer, as pro
 
 ### Styleguides
 
-* [ember-styleguide](https://github.com/ember-learn/ember-styleguide) ⭐ 80 | 🐛 44 | 🌐 JavaScript | 📅 2026-12-01
+* [ember-styleguide](https://github.com/ember-learn/ember-styleguide) ⭐ 80 | 🐛 44 | 🌐 JavaScript | 📅 2026-12-29
 * [Softlayer Ember.js](https://github.com/softlayer/ember-style-guide) ⭐ 39 | 🐛 6 | 📅 2017-08-04
 * [Netguru Ember.js](https://github.com/netguru/ember-styleguide)
 * [DockYard Ember.js](https://github.com/DockYard/styleguides/blob/master/engineering/ember.md)
@@ -1405,7 +1405,7 @@ to build any web application. It is focused on making you, the developer, as pro
 
 ### Tools
 
-* [Ember Inspector](https://github.com/emberjs/ember-inspector) ⭐ 970 | 🐛 77 | 🌐 JavaScript | 📅 2026-12-01 - Adds an Ember.js tab to Chrome or Firefox Developer Tools that allows you to inspect Ember.js objects in your application. - Officially maintained.
+* [Ember Inspector](https://github.com/emberjs/ember-inspector) ⭐ 971 | 🐛 80 | 🌐 JavaScript | 📅 2027-01-02 - Adds an Ember.js tab to Chrome or Firefox Developer Tools that allows you to inspect Ember.js objects in your application. - Officially maintained.
 * [remote-inspector](https://github.com/joostdevries/ember-cli-remote-inspector) ⭐ 92 | 🐛 5 | 🌐 JavaScript | 📅 2017-09-22 - Lets you inspect apps running on different devices/browsers over the network using websockets.
 * [Ember Data Sails Adapter](https://github.com/bmac/ember-data-sails-adapter) ⭐ 88 | 🐛 9 | 🌐 JavaScript | 📅 2024-01-13 - An Ember Data adaptor for the Sails.js sockets.
 * [Ember Perf](https://github.com/mike-north/ember-perf) ⭐ 73 | 🐛 27 | 🌐 JavaScript | 📅 2026-03-30 - Measure user-percieved performance data in your ember.js app.
@@ -1572,4 +1572,4 @@ to build any web application. It is focused on making you, the developer, as pro
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
